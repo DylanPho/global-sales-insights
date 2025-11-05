@@ -1,0 +1,121 @@
+product_id,product_name,category,unit_cost,unit_price
+P1000,Electronics Item 000,Electronics,160.77,192.34
+P1001,Beauty Item 001,Beauty,52.57,77.8
+P1002,Electronics Item 002,Electronics,358.2,478.12
+P1003,Electronics Item 003,Electronics,245.9,344.03
+P1004,Home & Kitchen Item 004,Home & Kitchen,58.62,68.62
+P1005,Electronics Item 005,Electronics,121.92,154.25
+P1006,Toys Item 006,Toys,26.81,31.14
+P1007,Sports & Outdoors Item 007,Sports & Outdoors,122.91,176.24
+P1008,Electronics Item 008,Electronics,84.38,110.81
+P1009,Electronics Item 009,Electronics,349.25,417.49
+P1010,Books Item 010,Books,20.49,24.83
+P1011,Books Item 011,Books,10.88,15.58
+P1012,Home & Kitchen Item 012,Home & Kitchen,63.07,84.44
+P1013,Home & Kitchen Item 013,Home & Kitchen,25.91,31.77
+P1014,Home & Kitchen Item 014,Home & Kitchen,92.09,110.93
+P1015,Electronics Item 015,Electronics,327.26,488.19
+P1016,Electronics Item 016,Electronics,332.07,417.37
+P1017,Electronics Item 017,Electronics,312.34,463.82
+P1018,Home & Kitchen Item 018,Home & Kitchen,82.59,123.56
+P1019,Home & Kitchen Item 019,Home & Kitchen,63.28,81.19
+P1020,Beauty Item 020,Beauty,25.75,39.22
+P1021,Toys Item 021,Toys,49.13,61.19
+P1022,Home & Kitchen Item 022,Home & Kitchen,104.16,136.9
+P1023,Electronics Item 023,Electronics,231.35,350.58
+P1024,Home & Kitchen Item 024,Home & Kitchen,118.73,174.17
+P1025,Sports & Outdoors Item 025,Sports & Outdoors,35.53,54.57
+P1026,Electronics Item 026,Electronics,388.91,498.89
+P1027,Electronics Item 027,Electronics,350.41,416.95
+P1028,Toys Item 028,Toys,5.69,6.87
+P1029,Toys Item 029,Toys,48.65,57.4
+P1030,Beauty Item 030,Beauty,19.58,27.4
+P1031,Home & Kitchen Item 031,Home & Kitchen,18.83,24.13
+P1032,Sports & Outdoors Item 032,Sports & Outdoors,87.04,133.32
+P1033,Sports & Outdoors Item 033,Sports & Outdoors,134.8,181.33
+P1034,Home & Kitchen Item 034,Home & Kitchen,77.92,96.93
+P1035,Sports & Outdoors Item 035,Sports & Outdoors,53.8,66.77
+P1036,Electronics Item 036,Electronics,393.07,571.58
+P1037,Sports & Outdoors Item 037,Sports & Outdoors,28.57,34.76
+P1038,Electronics Item 038,Electronics,89.26,114.23
+P1039,Electronics Item 039,Electronics,194.71,257.46
+P1040,Electronics Item 040,Electronics,211.86,301.42
+P1041,Electronics Item 041,Electronics,136.02,189.58
+P1042,Home & Kitchen Item 042,Home & Kitchen,85.14,114.86
+P1043,Home & Kitchen Item 043,Home & Kitchen,35.54,49.94
+P1044,Home & Kitchen Item 044,Home & Kitchen,83.35,125.82
+P1045,Home & Kitchen Item 045,Home & Kitchen,41.64,56.99
+P1046,Electronics Item 046,Electronics,382.48,590.95
+P1047,Electronics Item 047,Electronics,387.85,553.12
+P1048,Home & Kitchen Item 048,Home & Kitchen,43.23,67.0
+P1049,Toys Item 049,Toys,9.8,12.76
+P1050,Home & Kitchen Item 050,Home & Kitchen,42.55,60.83
+P1051,Electronics Item 051,Electronics,345.61,452.17
+P1052,Electronics Item 052,Electronics,356.82,521.43
+P1053,Books Item 053,Books,27.59,39.95
+P1054,Beauty Item 054,Beauty,54.66,79.82
+P1055,Electronics Item 055,Electronics,336.62,416.6
+P1056,Electronics Item 056,Electronics,160.2,232.65
+P1057,Beauty Item 057,Beauty,42.45,51.14
+P1058,Electronics Item 058,Electronics,280.79,327.34
+P1059,Beauty Item 059,Beauty,6.84,8.86
+P1060,Electronics Item 060,Electronics,371.08,475.24
+P1061,Home & Kitchen Item 061,Home & Kitchen,32.09,47.0
+P1062,Toys Item 062,Toys,21.46,28.99
+P1063,Electronics Item 063,Electronics,132.65,201.05
+P1064,Books Item 064,Books,29.12,36.93
+P1065,Toys Item 065,Toys,41.19,55.08
+P1066,Electronics Item 066,Electronics,321.33,398.53
+P1067,Sports & Outdoors Item 067,Sports & Outdoors,106.04,138.8
+P1068,Beauty Item 068,Beauty,35.65,42.29
+P1069,Home & Kitchen Item 069,Home & Kitchen,39.09,46.89
+P1070,Home & Kitchen Item 070,Home & Kitchen,92.39,115.94
+P1071,Home & Kitchen Item 071,Home & Kitchen,80.24,104.2
+P1072,Sports & Outdoors Item 072,Sports & Outdoors,78.65,109.94
+P1073,Books Item 073,Books,11.86,16.53
+P1074,Sports & Outdoors Item 074,Sports & Outdoors,100.78,134.61
+P1075,Sports & Outdoors Item 075,Sports & Outdoors,102.65,122.84
+P1076,Electronics Item 076,Electronics,91.91,142.31
+P1077,Electronics Item 077,Electronics,155.14,211.77
+P1078,Home & Kitchen Item 078,Home & Kitchen,50.81,77.73
+P1079,Sports & Outdoors Item 079,Sports & Outdoors,87.93,121.78
+P1080,Sports & Outdoors Item 080,Sports & Outdoors,134.53,189.95
+P1081,Beauty Item 081,Beauty,38.86,59.29
+P1082,Electronics Item 082,Electronics,300.89,372.17
+P1083,Home & Kitchen Item 083,Home & Kitchen,35.97,46.58
+P1084,Books Item 084,Books,12.92,19.52
+P1085,Sports & Outdoors Item 085,Sports & Outdoors,23.17,29.2
+P1086,Books Item 086,Books,28.62,42.35
+P1087,Electronics Item 087,Electronics,147.87,207.88
+P1088,Books Item 088,Books,4.37,5.61
+P1089,Books Item 089,Books,24.25,29.88
+P1090,Beauty Item 090,Beauty,35.48,49.12
+P1091,Beauty Item 091,Beauty,17.81,26.0
+P1092,Beauty Item 092,Beauty,37.78,47.64
+P1093,Books Item 093,Books,29.66,40.52
+P1094,Beauty Item 094,Beauty,11.05,16.54
+P1095,Electronics Item 095,Electronics,194.64,285.22
+P1096,Home & Kitchen Item 096,Home & Kitchen,11.74,14.75
+P1097,Electronics Item 097,Electronics,214.71,256.68
+P1098,Electronics Item 098,Electronics,223.45,289.33
+P1099,Home & Kitchen Item 099,Home & Kitchen,59.72,73.97
+P1100,Sports & Outdoors Item 100,Sports & Outdoors,113.18,171.3
+P1101,Sports & Outdoors Item 101,Sports & Outdoors,55.72,78.42
+P1102,Electronics Item 102,Electronics,399.55,594.9
+P1103,Home & Kitchen Item 103,Home & Kitchen,21.88,31.4
+P1104,Home & Kitchen Item 104,Home & Kitchen,108.92,139.29
+P1105,Electronics Item 105,Electronics,120.38,168.5
+P1106,Home & Kitchen Item 106,Home & Kitchen,88.34,115.05
+P1107,Home & Kitchen Item 107,Home & Kitchen,42.44,57.39
+P1108,Home & Kitchen Item 108,Home & Kitchen,97.24,116.28
+P1109,Sports & Outdoors Item 109,Sports & Outdoors,133.49,182.95
+P1110,Toys Item 110,Toys,24.35,36.65
+P1111,Home & Kitchen Item 111,Home & Kitchen,101.02,132.28
+P1112,Sports & Outdoors Item 112,Sports & Outdoors,57.19,72.92
+P1113,Electronics Item 113,Electronics,385.15,548.73
+P1114,Home & Kitchen Item 114,Home & Kitchen,20.03,23.72
+P1115,Home & Kitchen Item 115,Home & Kitchen,91.9,119.38
+P1116,Electronics Item 116,Electronics,99.19,152.02
+P1117,Home & Kitchen Item 117,Home & Kitchen,83.7,110.01
+P1118,Toys Item 118,Toys,47.35,62.46
+P1119,Toys Item 119,Toys,7.32,9.26

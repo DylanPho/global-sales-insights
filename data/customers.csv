@@ -1,0 +1,251 @@
+customer_id,customer_name,region,country,currency
+C1000,Acme Co,North America,Canada,CAD
+C1001,Umbrella Inc,Europe,United Kingdom,GBP
+C1002,Globex Group,North America,Canada,CAD
+C1003,Acme LLC,North America,United States,USD
+C1004,Umbrella LLC,Europe,United Kingdom,GBP
+C1005,Wonka Inc,Europe,United Kingdom,GBP
+C1006,Stark LLC,South America,Brazil,BRL
+C1007,Wonka Co,Europe,Germany,EUR
+C1008,Initech Inc,Asia,Japan,JPY
+C1009,Globex LLC,Asia,India,INR
+C1010,Globex Co,Oceania,Australia,AUD
+C1011,Stark LLC,Asia,India,INR
+C1012,Globex Group,South America,Brazil,BRL
+C1013,Stark Co,North America,Canada,CAD
+C1014,Globex LLC,Europe,United Kingdom,GBP
+C1015,Stark LLC,Europe,United Kingdom,GBP
+C1016,Globex Group,Europe,United Kingdom,GBP
+C1017,Hooli Co,Asia,Japan,JPY
+C1018,Wayne Co,Europe,Germany,EUR
+C1019,Stark LLC,Europe,United Kingdom,GBP
+C1020,Umbrella Inc,Europe,Germany,EUR
+C1021,Wonka Co,South America,Brazil,BRL
+C1022,Wayne LLC,Europe,United Kingdom,GBP
+C1023,Acme Co,Europe,United Kingdom,GBP
+C1024,Stark LLC,Oceania,Australia,AUD
+C1025,Wayne Inc,Europe,United Kingdom,GBP
+C1026,Wonka Group,South America,Brazil,BRL
+C1027,Stark Inc,Europe,Germany,EUR
+C1028,Stark Group,Europe,United Kingdom,GBP
+C1029,Wayne Inc,Oceania,Australia,AUD
+C1030,Hooli LLC,Europe,Germany,EUR
+C1031,Globex Inc,North America,United States,USD
+C1032,Wonka LLC,Europe,Germany,EUR
+C1033,Wonka Group,Oceania,Australia,AUD
+C1034,Acme LLC,Asia,Japan,JPY
+C1035,Wayne LLC,Asia,Japan,JPY
+C1036,Wonka Inc,Asia,Japan,JPY
+C1037,Acme Co,South America,Brazil,BRL
+C1038,Globex Co,Europe,Germany,EUR
+C1039,Initech Co,Europe,United Kingdom,GBP
+C1040,Acme Co,Europe,Germany,EUR
+C1041,Acme LLC,South America,Brazil,BRL
+C1042,Stark Inc,Asia,India,INR
+C1043,Umbrella LLC,North America,United States,USD
+C1044,Hooli LLC,North America,Canada,CAD
+C1045,Initech Group,Europe,Germany,EUR
+C1046,Stark Group,Europe,Germany,EUR
+C1047,Umbrella Co,Europe,United Kingdom,GBP
+C1048,Wayne Group,Oceania,Australia,AUD
+C1049,Globex Inc,South America,Brazil,BRL
+C1050,Globex Co,Europe,United Kingdom,GBP
+C1051,Umbrella Inc,North America,United States,USD
+C1052,Globex LLC,North America,United States,USD
+C1053,Globex LLC,Europe,United Kingdom,GBP
+C1054,Globex Inc,Asia,India,INR
+C1055,Hooli Inc,Asia,Japan,JPY
+C1056,Hooli Inc,Europe,Germany,EUR
+C1057,Wonka Inc,South America,Brazil,BRL
+C1058,Globex Group,North America,Canada,CAD
+C1059,Wonka Group,Asia,India,INR
+C1060,Acme LLC,South America,Brazil,BRL
+C1061,Wonka Co,North America,United States,USD
+C1062,Umbrella Inc,North America,Canada,CAD
+C1063,Hooli Inc,Europe,United Kingdom,GBP
+C1064,Initech Co,Oceania,Australia,AUD
+C1065,Umbrella LLC,South America,Brazil,BRL
+C1066,Globex LLC,South America,Brazil,BRL
+C1067,Globex Inc,North America,United States,USD
+C1068,Wonka Group,Europe,Germany,EUR
+C1069,Umbrella Group,South America,Brazil,BRL
+C1070,Initech Group,North America,United States,USD
+C1071,Wonka Co,North America,United States,USD
+C1072,Stark Group,South America,Brazil,BRL
+C1073,Initech Inc,South America,Brazil,BRL
+C1074,Umbrella LLC,Asia,Japan,JPY
+C1075,Wayne LLC,North America,United States,USD
+C1076,Hooli Inc,North America,United States,USD
+C1077,Globex Inc,North America,United States,USD
+C1078,Globex Inc,North America,Canada,CAD
+C1079,Globex Inc,Oceania,Australia,AUD
+C1080,Globex Group,North America,United States,USD
+C1081,Stark Inc,Asia,India,INR
+C1082,Umbrella Co,Asia,India,INR
+C1083,Initech Co,Oceania,Australia,AUD
+C1084,Wayne LLC,South America,Brazil,BRL
+C1085,Hooli LLC,North America,United States,USD
+C1086,Umbrella Co,North America,Canada,CAD
+C1087,Wayne LLC,Europe,Germany,EUR
+C1088,Wayne Co,Europe,United Kingdom,GBP
+C1089,Hooli Co,Europe,Germany,EUR
+C1090,Stark LLC,North America,United States,USD
+C1091,Stark LLC,Europe,Germany,EUR
+C1092,Initech Co,North America,Canada,CAD
+C1093,Umbrella Co,Asia,Japan,JPY
+C1094,Stark Group,Europe,United Kingdom,GBP
+C1095,Acme LLC,Asia,Japan,JPY
+C1096,Stark LLC,Oceania,Australia,AUD
+C1097,Wayne Inc,North America,United States,USD
+C1098,Initech Group,Asia,Japan,JPY
+C1099,Acme LLC,Oceania,Australia,AUD
+C1100,Initech LLC,North America,Canada,CAD
+C1101,Initech Group,Asia,India,INR
+C1102,Acme Co,Europe,Germany,EUR
+C1103,Acme Co,Asia,India,INR
+C1104,Umbrella LLC,Europe,United Kingdom,GBP
+C1105,Wonka Inc,Asia,India,INR
+C1106,Initech Inc,Europe,United Kingdom,GBP
+C1107,Acme Inc,Oceania,Australia,AUD
+C1108,Wonka Inc,Asia,India,INR
+C1109,Initech LLC,Asia,Japan,JPY
+C1110,Acme Group,Oceania,Australia,AUD
+C1111,Umbrella Group,Europe,United Kingdom,GBP
+C1112,Stark Inc,Asia,India,INR
+C1113,Acme Inc,Europe,United Kingdom,GBP
+C1114,Wayne Co,Oceania,Australia,AUD
+C1115,Stark Co,North America,Canada,CAD
+C1116,Wayne LLC,Oceania,Australia,AUD
+C1117,Stark Inc,North America,Canada,CAD
+C1118,Acme LLC,Asia,Japan,JPY
+C1119,Wayne Co,Oceania,Australia,AUD
+C1120,Globex Group,Oceania,Australia,AUD
+C1121,Stark LLC,Europe,United Kingdom,GBP
+C1122,Acme Inc,Oceania,Australia,AUD
+C1123,Wonka LLC,Asia,India,INR
+C1124,Wayne LLC,Asia,India,INR
+C1125,Stark Group,Asia,Japan,JPY
+C1126,Wonka Co,Asia,India,INR
+C1127,Umbrella Group,Europe,Germany,EUR
+C1128,Initech Co,Oceania,Australia,AUD
+C1129,Acme Co,Oceania,Australia,AUD
+C1130,Umbrella Group,Asia,Japan,JPY
+C1131,Hooli Group,Asia,India,INR
+C1132,Umbrella Group,South America,Brazil,BRL
+C1133,Globex Co,Europe,Germany,EUR
+C1134,Globex Inc,Asia,India,INR
+C1135,Umbrella Inc,Asia,Japan,JPY
+C1136,Acme LLC,Europe,Germany,EUR
+C1137,Hooli LLC,Europe,United Kingdom,GBP
+C1138,Wonka Inc,South America,Brazil,BRL
+C1139,Hooli Group,Oceania,Australia,AUD
+C1140,Initech LLC,Europe,United Kingdom,GBP
+C1141,Wonka Inc,North America,Canada,CAD
+C1142,Hooli LLC,Europe,Germany,EUR
+C1143,Globex Group,Europe,United Kingdom,GBP
+C1144,Hooli Co,Europe,Germany,EUR
+C1145,Wonka Group,South America,Brazil,BRL
+C1146,Hooli Group,Europe,Germany,EUR
+C1147,Umbrella Co,Asia,Japan,JPY
+C1148,Umbrella Co,South America,Brazil,BRL
+C1149,Globex Co,South America,Brazil,BRL
+C1150,Stark Co,Europe,United Kingdom,GBP
+C1151,Globex Inc,Asia,India,INR
+C1152,Umbrella Group,Europe,Germany,EUR
+C1153,Umbrella LLC,Europe,Germany,EUR
+C1154,Wonka Co,Oceania,Australia,AUD
+C1155,Wonka LLC,South America,Brazil,BRL
+C1156,Wonka Group,Europe,United Kingdom,GBP
+C1157,Wonka Group,North America,United States,USD
+C1158,Wayne Co,North America,United States,USD
+C1159,Wonka Inc,Oceania,Australia,AUD
+C1160,Umbrella Co,South America,Brazil,BRL
+C1161,Hooli LLC,Oceania,Australia,AUD
+C1162,Wayne Group,Oceania,Australia,AUD
+C1163,Hooli Inc,Europe,Germany,EUR
+C1164,Wonka LLC,North America,United States,USD
+C1165,Wonka Inc,North America,Canada,CAD
+C1166,Initech LLC,South America,Brazil,BRL
+C1167,Wonka Co,Asia,Japan,JPY
+C1168,Hooli Co,Europe,United Kingdom,GBP
+C1169,Wonka Co,Asia,India,INR
+C1170,Stark LLC,Oceania,Australia,AUD
+C1171,Acme LLC,South America,Brazil,BRL
+C1172,Umbrella LLC,Asia,India,INR
+C1173,Acme Inc,North America,United States,USD
+C1174,Acme Inc,Europe,United Kingdom,GBP
+C1175,Initech Group,Europe,United Kingdom,GBP
+C1176,Umbrella Group,North America,Canada,CAD
+C1177,Wayne Inc,Asia,Japan,JPY
+C1178,Initech Co,North America,Canada,CAD
+C1179,Acme Co,North America,Canada,CAD
+C1180,Wonka Inc,Oceania,Australia,AUD
+C1181,Umbrella LLC,North America,Canada,CAD
+C1182,Globex LLC,Asia,Japan,JPY
+C1183,Wonka Co,Asia,India,INR
+C1184,Wayne LLC,North America,Canada,CAD
+C1185,Hooli LLC,Oceania,Australia,AUD
+C1186,Wayne Group,Oceania,Australia,AUD
+C1187,Wonka Inc,Europe,Germany,EUR
+C1188,Hooli Group,Asia,Japan,JPY
+C1189,Stark Co,Oceania,Australia,AUD
+C1190,Globex Co,Europe,United Kingdom,GBP
+C1191,Umbrella Group,South America,Brazil,BRL
+C1192,Wayne LLC,Oceania,Australia,AUD
+C1193,Wayne Inc,South America,Brazil,BRL
+C1194,Umbrella Co,South America,Brazil,BRL
+C1195,Wayne Co,Asia,Japan,JPY
+C1196,Acme Inc,Asia,Japan,JPY
+C1197,Umbrella Group,North America,Canada,CAD
+C1198,Umbrella Group,South America,Brazil,BRL
+C1199,Hooli LLC,South America,Brazil,BRL
+C1200,Stark Inc,North America,Canada,CAD
+C1201,Umbrella Co,Oceania,Australia,AUD
+C1202,Hooli Co,Asia,India,INR
+C1203,Wayne Co,Oceania,Australia,AUD
+C1204,Stark Co,South America,Brazil,BRL
+C1205,Umbrella LLC,Asia,Japan,JPY
+C1206,Wayne LLC,Europe,United Kingdom,GBP
+C1207,Umbrella Inc,Europe,Germany,EUR
+C1208,Stark Co,South America,Brazil,BRL
+C1209,Umbrella Co,North America,Canada,CAD
+C1210,Wayne Inc,Europe,United Kingdom,GBP
+C1211,Acme Inc,Asia,Japan,JPY
+C1212,Acme LLC,Asia,Japan,JPY
+C1213,Initech Group,Asia,Japan,JPY
+C1214,Acme Co,North America,Canada,CAD
+C1215,Hooli Group,South America,Brazil,BRL
+C1216,Initech LLC,Asia,India,INR
+C1217,Hooli LLC,Asia,Japan,JPY
+C1218,Wonka Group,North America,Canada,CAD
+C1219,Acme Inc,North America,Canada,CAD
+C1220,Stark LLC,Europe,Germany,EUR
+C1221,Globex Group,Europe,United Kingdom,GBP
+C1222,Wonka Group,Europe,United Kingdom,GBP
+C1223,Stark Group,South America,Brazil,BRL
+C1224,Acme LLC,Asia,Japan,JPY
+C1225,Umbrella Co,Europe,United Kingdom,GBP
+C1226,Initech Inc,North America,Canada,CAD
+C1227,Globex Inc,Europe,Germany,EUR
+C1228,Wonka Group,North America,United States,USD
+C1229,Stark LLC,South America,Brazil,BRL
+C1230,Stark Co,Europe,United Kingdom,GBP
+C1231,Globex Inc,South America,Brazil,BRL
+C1232,Umbrella Group,Asia,Japan,JPY
+C1233,Umbrella Inc,North America,Canada,CAD
+C1234,Initech LLC,Asia,Japan,JPY
+C1235,Initech Co,North America,United States,USD
+C1236,Hooli LLC,Asia,Japan,JPY
+C1237,Stark Group,South America,Brazil,BRL
+C1238,Hooli Group,Asia,Japan,JPY
+C1239,Acme Group,North America,Canada,CAD
+C1240,Stark LLC,Asia,India,INR
+C1241,Umbrella LLC,North America,Canada,CAD
+C1242,Acme Inc,Asia,Japan,JPY
+C1243,Hooli Co,South America,Brazil,BRL
+C1244,Wonka Group,Europe,Germany,EUR
+C1245,Hooli Co,North America,Canada,CAD
+C1246,Wayne Co,Oceania,Australia,AUD
+C1247,Initech Co,North America,Canada,CAD
+C1248,Hooli Co,Oceania,Australia,AUD
+C1249,Acme Group,Oceania,Australia,AUD
